@@ -17,3 +17,7 @@ The model samples at 2 kHz and applies a 61-tap Hann-windowed FIR filter. The pl
 Open `index.html` in a browser. All calculations run locally with no dependencies. To check the model and rendering logic, run `node test.cjs` from the repository root with Node.js 18 or newer.
 
 This educational companion was built with AI assistance for Hasan Rayhan Rabbe’s portfolio.
+
+## Inspect the data
+
+Use **Download CSV** to export 101 input and filtered samples over 50 ms. The browser generates the file locally.
